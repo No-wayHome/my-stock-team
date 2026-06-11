@@ -1,0 +1,20 @@
+{
+  "name": "my-stock-team",
+  "owner": {
+    "name": "stock-team"
+  },
+  "metadata": {
+    "description": "한국 주식 리서치 멀티 에이전트 팀 플러그인 카탈로그",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "my-stock-team",
+      "source": "./",
+      "version": "1.0.0",
+      "description": "펀더멘털·시장기술·뉴스/센티먼트·리스크·품질검증 5종 애널리스트 + report-pptx 스킬 + /analyze-stock 워크플로 커맨드.",
+      "category": "finance",
+      "keywords": ["stock", "research", "korea", "pptx"]
+    }
+  ]
+}

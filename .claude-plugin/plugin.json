@@ -1,0 +1,18 @@
+{
+  "name": "my-stock-team",
+  "version": "1.0.0",
+  "description": "한국 주식 리서치 멀티 에이전트 팀 — 펀더멘털(DART)·시장기술(FDR)·뉴스/센티먼트·리스크(pykrx)·품질검증 5종 서브에이전트와, 리서치를 디자인된 PPTX로 내보내는 report-pptx 스킬, 종목 분석 워크플로 커맨드(/analyze-stock)를 묶었습니다. 성장·모멘텀 중심, 단기(~6개월) 시계.",
+  "author": {
+    "name": "stock-team"
+  },
+  "keywords": [
+    "stock",
+    "research",
+    "korea",
+    "dart",
+    "pptx",
+    "multi-agent",
+    "finance"
+  ],
+  "license": "MIT"
+}
